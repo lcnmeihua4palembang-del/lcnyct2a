@@ -1,0 +1,2 @@
+# lcnyct2a
+LCN YCT2 SIMULASI A
